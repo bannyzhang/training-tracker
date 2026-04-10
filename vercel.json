@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "dist"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ],
+  "env": {
+    "REACT_APP_API_URL": "https://wufxqfokwjrgccyhvanc.supabase.co/functions/v1/api",
+    "REACT_APP_SUPABASE_URL": "https://wufxqfokwjrgccyhvanc.supabase.co",
+    "REACT_APP_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind1ZnhxZm9rd2pyZ2NjeWh2YW5jIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU4MTUzOTEsImV4cCI6MjA5MTM5MTM5MX0.clRxgRCpv-MXEhmjzb_N6SLdTOoMyjrYdMeCTU2GKlY"
+  }
+}
